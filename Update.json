@@ -1,15 +1,10 @@
 {
   "Version": "3.0",
-  "Notification": "Tối ưu clear Ram",
+  "Notification": "Fix giao dịch tool gom",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/TOOLPVT.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/TOOL_UPSM.exe",
       "Path": "\\"
     },
     {
