@@ -8,6 +8,11 @@
       "Path": "\\"
     },
     {
+      "Name": "TOOL_UPSM.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/TOOL_UPSM.exe",
+      "Path": "\\"
+    },
+    {
       "Name": "iditem.txt",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/iditem.txt",
       "Path": "\\"
