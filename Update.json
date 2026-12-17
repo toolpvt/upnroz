@@ -1,6 +1,6 @@
 {
-  "Version": "3.0",
-  "Notification": "Fix giao dịch tool gom",
+  "Version": "4.0",
+  "Notification": "Thêm map Sự kiện",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
