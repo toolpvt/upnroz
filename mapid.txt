@@ -228,8 +228,8 @@
 227: Khu Rừng Cereal
 228: 
 229: 
-230: 
-231: 
+230: Fossil Foundry 3
+231: Underwater Ice Cave 2
 232: 
 233: 
 234: 
@@ -255,7 +255,7 @@
 254: Địa ngục
 255: Động kho báu
 256: Map test 1
-257: Map test 2
-258: Map test 3
+257: Cung điện Bill
+258: Heroes
 259: Bờ biển phía Đông
 260: Bờ biển phía Tây
