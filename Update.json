@@ -6,16 +6,6 @@
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/TOOLPVT.exe",
       "Path": "\\"
-    },
-    {
-      "Name": "iditem.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/iditem.txt",
-      "Path": "\\"
-    },
-    {
-      "Name": "mapid.txt",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/mapid.txt",
-      "Path": "\\"
     }
   ]
 }
