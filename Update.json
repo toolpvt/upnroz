@@ -1,15 +1,10 @@
 {
-  "Version": "4.0",
-  "Notification": "Thêm map Sự kiện",
+  "Version": "5.0",
+  "Notification": "Thêm map 4 map mới",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/TOOLPVT.exe",
-      "Path": "\\"
-    },
-    {
-      "Name": "TOOL_UPSM.exe",
-      "Link": "https://raw.githubusercontent.com/toolpvt/upnroz/main/TOOL_UPSM.exe",
       "Path": "\\"
     },
     {
