@@ -220,8 +220,8 @@
 219: Khu Vực 219
 220: Khu Vực 220
 221: Khu Vực 221
-222: Khu Vực 222
-223: Khu Vực 223
+222: Ngũ Hành Sơn
+223: Ngũ Hành Sơn
 224: Thành Phố Sugarian
 225: Tàn Tích Cerealian
 226: Núi Cereal
